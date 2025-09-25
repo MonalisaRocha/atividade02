@@ -1,0 +1,12 @@
+# Atividade 2 – Variáveis Simples
+# Crie variáveis para nome, idade e cidade.
+# Mostre na tela a frase:
+# Meu nome é ___, tenho ___ anos e moro em ___.
+
+# Atividade02 - Variáveis Simples
+
+nome= input ("Digite seu nome")
+idade= input ("Digite sua idade")
+cidade= ("Digide sua cidade")
+
+print ("Meu nome é {nome}, minha idade é {idade}, minha cidade é {cidade}")
